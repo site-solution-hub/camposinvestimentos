@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Campos Investimentos Imobiliários | Imobiliária em Conselheiro Lafaiete MG</title>
+
+<meta name="description" content="Campos Investimentos Imobiliários em Conselheiro Lafaiete MG. Compra e venda de imóveis, casas, apartamentos, terrenos, consórcio imobiliário, financiamento imobiliário, imóveis rurais, sítios, fazendas e oportunidades de investimento.">
+<meta name="keywords" content="imobiliária em Conselheiro Lafaiete, comprar casa em Conselheiro Lafaiete, vender imóvel Lafaiete, terrenos à venda, apartamentos à venda, casas à venda, consórcio imobiliário, financiamento imobiliário, corretor de imóveis, imóveis rurais MG, fazenda à venda, sítio à venda, investimento imobiliário">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Campos Investimentos Imobiliários">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+color:#111;
+overflow-x:hidden;
+}
+
+/* TOPO */
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:#fff;
+}
+
+.hero{
+max-width:1000px;
+animation:fadeUp 1.2s ease;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+line-height:1.1;
+}
+
+.hero p{
+font-size:24px;
+line-height:1.7;
+margin-bottom:35px;
+}
+
+.btn-area{
+display:flex;
+gap:15px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:16px 28px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+display:inline-block;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.whats{
+background:#25D366;
+color:#fff;
+}
+
+.insta{
+background:#fff;
+color:#111;
+}
+
+/* GERAL */
+
+section{
+padding:80px 20px;
+max-width:1300px;
+margin:auto;
+}
+
+.title{
+font-size:42px;
+text-align:center;
+margin-bottom:50px;
+color:#06352f;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:18px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+transition:.3s;
+animation:fadeUp 1s ease;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+font-size:25px;
+margin-bottom:15px;
+color:#0b5c52;
+}
+
+.card p{
+line-height:1.7;
+color:#444;
+}
+
+/* BANNER */
+
+.banner{
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+padding:120px 20px;
+text-align:center;
+color:#fff;
+}
+
+.banner h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.banner p{
+font-size:22px;
+max-width:900px;
+margin:auto;
+line-height:1.7;
+}
+
+/* DEPOIMENTOS */
+
+.dep{
+background:#eef5f1;
+}
+
+.depbox{
+background:#fff;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.depbox strong{
+display:block;
+margin-top:15px;
+color:#0b5c52;
+}
+
+/* FORM */
+
+.form-area{
+background:#06352f;
+color:#fff;
+border-radius:25px;
+padding:60px 25px;
+}
+
+.form-area h2{
+text-align:center;
+font-size:42px;
+margin-bottom:35px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+}
+
+input, textarea{
+width:100%;
+padding:16px;
+margin-bottom:15px;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+button{
+width:100%;
+padding:16px;
+border:none;
+border-radius:12px;
+background:#25D366;
+color:#fff;
+font-size:20px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1fb457;
+}
+
+/* SEO */
+
+.seo{
+line-height:2;
+font-size:18px;
+color:#333;
+}
+
+/* FOOTER */
+
+footer{
+background:#021f1c;
+color:#fff;
+text-align:center;
+padding:35px 20px;
+margin-top:50px;
+}
+
+/* FLOAT */
+
+.float{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:#fff;
+padding:18px 24px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+z-index:999;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.title{
+font-size:30px;
+}
+
+.banner h2{
+font-size:32px;
+}
+
+.banner p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+
+<h1>Campos Investimentos Imobiliários</h1>
+
+<p>
+Imobiliária em Conselheiro Lafaiete especializada em compra e venda de imóveis, casas, apartamentos, terrenos, consórcio imobiliário, financiamento imobiliário, imóveis rurais e investimentos seguros.
+</p>
+
+<div class="btn-area">
+<a class="btn whats" href="https://wa.me/5531980302628" target="_blank">WhatsApp</a>
+
+<a class="btn insta" href="https://www.instagram.com/camposinvestimentos/" target="_blank">Instagram</a>
+</div>
+
+</div>
+</header>
+
+<section>
+
+<h2 class="title">Nossos Serviços</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Compra e Venda de Imóveis</h3>
+<p>Casas, apartamentos, terrenos, imóveis comerciais e oportunidades exclusivas em Conselheiro Lafaiete e região.</p>
+</div>
+
+<div class="card">
+<h3>Consórcio Imobiliário</h3>
+<p>Consórcio para casa própria, investimento e cartas contempladas com atendimento especializado.</p>
+</div>
+
+<div class="card">
+<h3>Financiamento Imobiliário</h3>
+<p>Aprovação de crédito, simulação bancária e suporte completo até a assinatura.</p>
+</div>
+
+<div class="card">
+<h3>Imóveis Rurais</h3>
+<p>Sítios, chácaras, fazendas e propriedades rurais para moradia ou investimento.</p>
+</div>
+
+<div class="card">
+<h3>Avaliação Imobiliária</h3>
+<p>Análise de mercado, valor venal e consultoria para compra e venda com segurança.</p>
+</div>
+
+<div class="card">
+<h3>Investimentos</h3>
+<p>Oportunidades rentáveis em imóveis urbanos e rurais em Minas Gerais.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="banner">
+
+<h2>Seu Novo Imóvel Começa Aqui</h2>
+
+<p>
+Atendimento personalizado, confiança, segurança jurídica e as melhores oportunidades do mercado imobiliário em Conselheiro Lafaiete MG.
+</p>
+
+</section>
+
+<section class="dep">
+
+<h2 class="title">Depoimentos de Clientes</h2>
+
+<div class="grid">
+
+<div class="depbox">
+<p>Excelente imobiliária em Conselheiro Lafaiete. Atendimento rápido e transparente.</p>
+<strong>Mariana Souza</strong>
+</div>
+
+<div class="depbox">
+<p>Consegui meu consórcio imobiliário com total suporte. Recomendo muito.</p>
+<strong>Carlos Mendes</strong>
+</div>
+
+<div class="depbox">
+<p>Vendi meu imóvel rapidamente e com segurança. Profissionais diferenciados.</p>
+<strong>Roberto Lima</strong>
+</div>
+
+</div>
+
+</section>
+
+<section class="form-area">
+
+<h2>Solicite Atendimento</h2>
+
+<form action="https://wa.me/5531980302628" target="_blank">
+
+<input type="text" placeholder="Seu nome" required>
+
+<input type="text" placeholder="WhatsApp" required>
+
+<input type="email" placeholder="Seu e-mail">
+
+<textarea rows="5" placeholder="Qual imóvel você procura?"></textarea>
+
+<button type="submit">Falar no WhatsApp</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2 class="title">Imobiliária com SEO Forte no Google</h2>
+
+<p class="seo">
+Campos Investimentos Imobiliários é referência em imobiliária em Conselheiro Lafaiete MG, compra e venda de imóveis, casas à venda em Conselheiro Lafaiete, apartamentos à venda, terrenos financiados, consórcio imobiliário, financiamento habitacional, imóveis rurais em Minas Gerais, sítios à venda, fazendas à venda, corretor de imóveis em Conselheiro Lafaiete, imobiliária perto de mim, imóveis em Ouro Branco, imóveis em Congonhas, imóveis em Ouro Preto e oportunidades de investimento imobiliário.
+</p>
+
+</section>
+
+<footer>
+
+Campos Investimentos Imobiliários © 2026 <br>
+Conselheiro Lafaiete - MG | Imóveis | Consórcio | Financiamento
+
+</footer>
+
+<a class="float" href="https://wa.me/5531980302628" target="_blank">WhatsApp</a>
+
+</body>
+</html>
